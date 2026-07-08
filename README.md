@@ -56,7 +56,7 @@
 > Open to **collaborations**, **freelance opportunities**, and **innovative projects**!"
 
 <p align="center">
-  📫 Reach me at: <a href="mailto:yashvishnoi309@gmail.com">yashvishnoi309@gmail.com</a>
+  📫 Reach me at: <a href="mailto:hello@yashvishnoi.pro">hello@yashvishnoi.pro</a>
 </p>
 
 <!-- Waving Footer -->
