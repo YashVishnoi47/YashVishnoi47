@@ -1,65 +1,77 @@
-<!-- Fixed Animated Header -->
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=4000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=800&lines=Hey+there!+👋+I'm+Yash;Full-Stack+Web+Developer" alt="Animated Typing Banner">
-</div>
+ <div align="center">
 
----
+# Yash Vishnoi
 
-### 🌟 **Connect With Me**
+**Design Engineer · Developer · Builder**
 
-<p align="center">
-  <a href="https://instagram.com/yashss.realm" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-FF2D87?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="https://x.com/Yash_Vishnoi7" target="_blank">
-    <img src="https://img.shields.io/badge/-X/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter/X">
-  </a>
-  <a href="mailto:yashvishnoi309@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://yashvishnoi.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/-Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
-  </a>
-</p>
+Designing thoughtful digital experiences. Building the tools and systems behind them.
 
----
-
-### 🚀 **Tech Stack & Tools**
-
-<div align="center">
-  
-#### **Frontend Expertise**
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-
-#### **Backend & Database**
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js">
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white" alt="Socket.io">
-
-#### **Deployment & DevOps**
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" alt="Render">
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions">
+[Portfolio](https://yashvishnoi.site) &nbsp;·&nbsp; [X](https://x.com/Yash_Vishnoi7) &nbsp;·&nbsp; [Email](mailto:hello@yashvishnoi.site)
 
 </div>
 
 ---
 
-### 💬 **Let's Collaborate!**
+### 01 / A little about me
 
-> "Passionate about creating **high-performance web applications** with modern stacks.<br>
-> Open to **collaborations**, **freelance opportunities**, and **innovative projects**!"
+I'm Yash — a design engineer working at the intersection of **design, engineering, and AI**.
 
-<p align="center">
-  📫 Reach me at: <a href="mailto:hello@yashvishnoi.pro">hello@yashvishnoi.pro</a>
-</p>
+I enjoy turning ideas into polished digital experiences, from the first design exploration to writing the code and shipping it to production.
 
-<!-- Waving Footer -->
+I care about the details: thoughtful interfaces, subtle interactions, clean architecture, and performance that doesn't compromise the experience.
+
+Currently, I'm building my own **AI-powered web development studio**, exploring how design, engineering, and AI can come together to make building for the web better.
+
+### 02 / Currently building
+
+**01 — AI-powered Web Development Studio**
+
+Building a studio of my own, focused on creating exceptional websites through thoughtful design, modern engineering, and AI-powered workflows.
+
+**02 — [Amines UI](https://ui.amines.fun)**
+
+An evolving collection of beautifully crafted React components, animations, and UI building blocks. A place where I experiment with interface design and bring ideas to life.
+
+**03 — Client Projects**
+
+Designing and developing minimal, high-performance websites for businesses, startups, and law firms.
+
+[Explore my work →](https://yashvishnoi.site)
+
+### 03 / My toolkit
+
+**Design & Interaction**
+
+Figma · UI/UX · Prototyping · Motion Design · Framer Motion
+
+**Frontend**
+
+JavaScript · React · Next.js · Tailwind CSS · HTML
+
+**Backend & Infrastructure**
+
+Node.js · Express.js · MongoDB · REST APIs
+
+**Tools & Workflow**
+
+Git · GitHub · Vercel · AI-assisted Development
+
+### 04 / Beyond the screen
+
+Most of my time goes into designing, building, experimenting, and learning something new.
+
+Away from the desk, you'll probably find me at the gym or watching anime.
+
+I also share what I'm building, things I'm learning, and occasional design experiments on X.
+
+---
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer" width="100%"/>
+
+**Have an interesting idea? Let's build something.**
+
+[Portfolio](https://yashvishnoi.site) &nbsp;·&nbsp; [Connect on X](https://x.com/Yash_Vishnoi7) &nbsp;·&nbsp; [Say hello](mailto:hello@yashvishnoi.site)
+
+<sub>Design with intent. Build with care. Ship often.</sub>
+
 </div>
